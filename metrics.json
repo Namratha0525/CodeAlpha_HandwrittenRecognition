@@ -1,0 +1,81 @@
+{
+  "0": {
+    "precision": 1.0,
+    "recall": 0.9722222222222222,
+    "f1-score": 0.9859154929577465,
+    "support": 36.0
+  },
+  "1": {
+    "precision": 0.9459459459459459,
+    "recall": 0.9722222222222222,
+    "f1-score": 0.958904109589041,
+    "support": 36.0
+  },
+  "2": {
+    "precision": 0.9444444444444444,
+    "recall": 0.9714285714285714,
+    "f1-score": 0.9577464788732394,
+    "support": 35.0
+  },
+  "3": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 37.0
+  },
+  "4": {
+    "precision": 0.972972972972973,
+    "recall": 1.0,
+    "f1-score": 0.9863013698630136,
+    "support": 36.0
+  },
+  "5": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 37.0
+  },
+  "6": {
+    "precision": 1.0,
+    "recall": 0.9444444444444444,
+    "f1-score": 0.9714285714285714,
+    "support": 36.0
+  },
+  "7": {
+    "precision": 0.972972972972973,
+    "recall": 1.0,
+    "f1-score": 0.9863013698630136,
+    "support": 36.0
+  },
+  "8": {
+    "precision": 0.9411764705882353,
+    "recall": 0.9142857142857143,
+    "f1-score": 0.927536231884058,
+    "support": 35.0
+  },
+  "9": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 36.0
+  },
+  "accuracy": 0.9777777777777777,
+  "macro avg": {
+    "precision": 0.9777512806924571,
+    "recall": 0.9774603174603176,
+    "f1-score": 0.9774133624458685,
+    "support": 360.0
+  },
+  "weighted avg": {
+    "precision": 0.978069000372922,
+    "recall": 0.9777777777777777,
+    "f1-score": 0.9777320215826535,
+    "support": 360.0
+  },
+  "dataset": "UCI Optical Recognition of Handwritten Digits",
+  "training_samples": 1221,
+  "validation_samples": 216,
+  "test_samples": 360,
+  "best_epoch": 20,
+  "validation_accuracy": 0.9953703880310059
+}
